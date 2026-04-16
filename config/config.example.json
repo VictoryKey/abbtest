@@ -1,0 +1,58 @@
+{
+  "general": {
+    "language": "zh_CN",
+    "theme": "light",
+    "auto_check_updates": true,
+    "save_window_state": true
+  },
+  
+  "adb": {
+    "adb_path": "",
+    "auto_find_adb": true,
+    "default_timeout": 30,
+    "enable_wireless": true,
+    "wireless_port": 5555,
+    "auto_reconnect": true
+  },
+  
+  "file_manager": {
+    "default_path": "/sdcard/",
+    "show_hidden_files": false,
+    "confirm_delete": true,
+    "auto_pull_preview": true,
+    "max_preview_size": 1048576,
+    "default_encoding": "utf-8"
+  },
+  
+  "privilege": {
+    "auto_escalate": true,
+    "default_method": "auto",
+    "enable_exploits": false,
+    "risk_level": "medium",
+    "save_attempt_logs": true,
+    "max_attempts": 5
+  },
+  
+  "appearance": {
+    "font_family": "Arial",
+    "font_size": 11,
+    "icon_theme": "default",
+    "show_animations": true,
+    "compact_mode": false
+  },
+  
+  "shortcuts": {
+    "refresh_devices": "F5",
+    "take_screenshot": "Ctrl+Shift+S",
+    "open_shell": "Ctrl+`",
+    "file_pull": "Ctrl+P",
+    "file_push": "Ctrl+Shift+P",
+    "show_logcat": "Ctrl+L"
+  },
+  
+  "recent": {
+    "recent_files": [],
+    "recent_commands": [],
+    "recent_ips": []
+  }
+}

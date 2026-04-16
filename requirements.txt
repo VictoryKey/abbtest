@@ -1,0 +1,12 @@
+﻿# ADB Assistant 依赖包
+# 安装: pip install -r requirements.txt
+
+# GUI框架
+pillow>=9.0.0  # 图像处理（图标、截图）
+
+# 可选依赖（增强功能）
+# requests>=2.28.0  # 网络请求（未来更新功能）
+# psutil>=5.9.0    # 系统监控
+
+# 开发依赖
+# pyinstaller>=5.0  # 打包为可执行文件

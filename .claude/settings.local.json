@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 qt_ui.py)",
+      "Bash(python3:*)",
+      "Bash(echo \"退出码: $?\")",
+      "Bash(echo \"崩溃, 退出码: $?\")",
+      "Bash(echo \"超时或崩溃, 退出码: $?\")",
+      "Bash(kill %1)",
+      "Bash(wait)",
+      "Bash(scrcpy --version)",
+      "Read(//Users/bam/Tools/**)",
+      "Bash(/Users/bam/Tools/scrcpy-macos-aarch64-v3.3.4/scrcpy:*)",
+      "Bash(adb devices:*)",
+      "Bash(adb shell:*)",
+      "Bash(./scrcpy --serial=f856105d)",
+      "Bash(pkill -f scrcpy)",
+      "Bash(grep -v \"^$\")",
+      "Bash(pkill -f test_scrcpy_qt)",
+      "Bash(pkill -f \"python3.*qt_ui\")",
+      "Bash(pkill -f \"python3.*launch\")",
+      "Bash(pkill -f launch.py pkill -f scrcpy sleep 1)",
+      "Bash(pkill -f qt_ui cd /Users/bam/Tools/adb_assistant)",
+      "Bash(pkill -f scrcpy sleep 1)",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)"
+    ]
+  }
+}
